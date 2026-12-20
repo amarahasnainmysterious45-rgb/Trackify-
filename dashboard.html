@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – Trackify</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+  <main class="container">
+    <div id="flash-container"></div>
+
+    <header class="page-header">
+      <h1 id="greeting"></h1>
+      <p>Your personal lost &amp; found hub</p>
+    </header>
+
+    <section class="stats-grid" id="statsGrid"></section>
+
+    <section class="split">
+      <div class="card">
+        <div class="card-head">
+          <h2>My Recent Reports</h2>
+          <a href="report.html" class="btn btn-primary btn-sm">+ New Report</a>
+        </div>
+        <div class="item-list" id="myItems"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>Recent Matches</h2></div>
+        <div id="recentMatches"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
